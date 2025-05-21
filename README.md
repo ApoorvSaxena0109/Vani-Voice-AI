@@ -2,7 +2,7 @@
 
 An enterprise-grade, production-ready AI-powered voice calling system with robust support for Indian telecom infrastructure, regional languages, and compliance requirements.
 
-![Enterprise Voice AI Telecaller Banner](docs/images/enterprise-banner.png)
+![Enterprise Voice AI Telecaller Banner](images/enterprise-banner.svg)
 
 ## Enterprise Features
 
