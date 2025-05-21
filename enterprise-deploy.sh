@@ -2050,5 +2050,19 @@ configure_integrations() {
     echo "EXTERNAL_INTEGRATIONS=${INTEGRATION_LIST}" >> "${CONFIG_DIR}/deployment.conf"
     
     echo
-}.env"
-                chmod 600 "${CONFIG_DIR}/secrets/custom_crm
+}
+# Main script execution
+display_banner
+initialize_deployment
+select_deployment_mode
+assess_infrastructure
+configure_sip_provider
+configure_languages
+configure_system_scale
+configure_security_compliance
+configure_monitoring
+configure_integrations
+
+echo -e "${GREEN}${BOLD}Configuration complete!${NC}"
+echo -e "Deployment configuration has been saved to: ${CONFIG_DIR}"
+echo
