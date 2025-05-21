@@ -2,7 +2,7 @@
 
 An enterprise-grade, production-ready AI-powered voice calling system with robust support for Indian telecom infrastructure, regional languages, and compliance requirements.
 
-![Enterprise Voice AI Telecaller Banner](images/enterprise-banner.svg)
+![Enterprise Voice AI Telecaller Banner](images/vanivoice-logo.svg)
 
 ## Enterprise Features
 
