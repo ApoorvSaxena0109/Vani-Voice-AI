@@ -58,6 +58,7 @@ chmod +x enterprise-deploy.sh
 ./enterprise-deploy.sh
 ```
 ![Intial Setup](/images/image.png)
+Once The Script is run it will ask uvers choice and will give recommendations as per the Hardware in use.
 The Enterprise Deployment Manager will:
 1. Perform comprehensive infrastructure assessment
 2. Validate network conditions and telecom connectivity
