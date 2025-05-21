@@ -1,0 +1,21 @@
+# System Requirements for Enterprise Voice AI Telecaller Deployment
+# Install using: apt-get install -y $(grep -v '^#' requirements.txt)
+
+# Essential
+bc
+curl
+netcat-openbsd
+
+# For SIP testing (optional)
+sipsak
+
+# For Docker deployments
+docker.io
+docker-compose
+
+# For Kubernetes deployments
+kubectl
+helm
+
+# For infrastructure assessment
+uuid-runtime

@@ -31,6 +31,17 @@ An enterprise-grade, production-ready AI-powered voice calling system with robus
 - 50Mbps+ reliable network connection
 - Ubuntu 20.04 LTS or RHEL 8+
 
+
+
+## Prerequisites
+
+Before running the deployment script, ensure your system has the following dependencies:
+
+```bash
+# Install dependencies
+sudo apt-get update
+sudo apt-get install -y $(grep -v '^#' requirements.txt)
+```
 ## Quick Start with Enterprise Deployment Manager
 
 Our Enterprise Deployment Manager guides you through a production-ready installation with minimal effort:
