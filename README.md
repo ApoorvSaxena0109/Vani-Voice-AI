@@ -57,7 +57,7 @@ chmod +x enterprise-deploy.sh
 # Run the interactive deployment manager
 ./enterprise-deploy.sh
 ```
-
+![Intial Setup](/images/image.png)
 The Enterprise Deployment Manager will:
 1. Perform comprehensive infrastructure assessment
 2. Validate network conditions and telecom connectivity
@@ -207,25 +207,7 @@ For environments without Kubernetes, we offer a HA Docker-based deployment:
 docker service ls
 ```
 
-## Enterprise Support Options
 
-| Support Tier | Response Time | Coverage | Features |
-|--------------|--------------|----------|----------|
-| Standard | 24 hours | 8×5 | Email, ticketing system |
-| Business | 8 hours | 16×5 | Email, ticketing, chat |
-| Enterprise | 1 hour | 24×7 | Email, ticketing, chat, phone, dedicated engineer |
-| Mission Critical | 15 minutes | 24×7 | All channels, on-site support, architecture reviews |
-
-## Performance Benchmarks
-
-| Metric | Standard Deployment | Enterprise Deployment |
-|--------|---------------------|----------------------|
-| Concurrent Calls | Up to 100 | 1,000+ |
-| Speech Recognition Latency | < 500ms | < 200ms |
-| ASR Accuracy (Indian English) | 92% | 95%+ |
-| ASR Accuracy (Hindi) | 88% | 93%+ |
-| System Availability | 99.9% | 99.99% |
-| Maximum Call Volume | 10,000/day | 100,000+/day |
 
 ## Troubleshooting & Diagnostics
 
