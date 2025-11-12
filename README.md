@@ -1,318 +1,304 @@
-# Enterprise Voice AI Telecaller
+# Vani Voice AI - MVP
 
-An enterprise-grade, production-ready AI-powered voice calling system with robust support for Indian telecom infrastructure, regional languages, and compliance requirements.
+A functional MVP of an AI-powered voice calling system with support for Indian telecom infrastructure and regional languages.
 
-![Enterprise Voice AI Telecaller Banner](images/vanivoice-logo.svg)
+![Vani Voice AI](images/vanivoice-logo.svg)
 
-## Enterprise Features
+## Current MVP Features
 
-- **High Availability Architecture**: Active-active clustering with no single points of failure
-- **Regional Language Excellence**: Production-quality speech recognition for Indian English, Hindi, and Hinglish with dialect customization
-- **Telecom Integration**: Certified compatibility with all major Indian SIP/PRI providers with fallback mechanisms
-- **Regulatory Compliance**: Built-in TRAI compliance, call recording consent management, and DND verification
-- **Enterprise Security**: End-to-end encryption, role-based access control, and audit trails
-- **Intelligent Scaling**: Automatic scaling based on call volume patterns and predictive analytics
-- **Business Continuity**: Geo-redundant deployment options with automatic failover
-- **Enterprise Integration**: Pre-built connectors for major CRM/ERP systems and contact center platforms
+This is a **working Minimum Viable Product** that demonstrates:
 
-## System Requirements
+- ✅ **Web Dashboard**: Real-time call monitoring and management
+- ✅ **Call Management API**: RESTful API for call operations
+- ✅ **Database Integration**: SQLite for call logs and analytics
+- ✅ **Speech Services Framework**: Ready for TTS/STT integration
+- ✅ **Multi-language Support**: Framework for Hindi, English, Hinglish
+- ✅ **Docker Deployment**: Containerized deployment ready
+- ✅ **Statistics & Analytics**: Real-time call metrics
+- ✅ **Call Simulation**: Demo mode for testing workflows
 
-### Production Deployment (Recommended)
-- Kubernetes cluster with minimum 6 nodes (3 for core services, 3 for databases/storage)
-- Each node: 8+ vCPUs, 32GB+ RAM
-- 500GB+ SSD storage with backup capabilities
-- Enterprise-grade network with QoS support (100Mbps+ dedicated bandwidth)
-- Multi-AZ deployment for high availability
+## Quick Start
 
-### Minimal Viable Deployment
-- 3 servers (physical or virtual)
-- Each server: 4+ vCPUs, 16GB+ RAM
-- 200GB+ SSD storage
-- 50Mbps+ reliable network connection
-- Ubuntu 20.04 LTS or RHEL 8+
-
-
-
-## Prerequisites
-
-Before running the deployment script, ensure your system has the following dependencies:
-
-```bash
-# Install dependencies
-sudo apt-get update
-sudo apt-get install -y $(grep -v '^#' requirements.txt)
-```
-## Quick Start with Enterprise Deployment Manager
-
-Our Enterprise Deployment Manager guides you through a production-ready installation with minimal effort:
+### Option 1: Docker Deployment (Recommended)
 
 ```bash
 # Clone the repository
-git clone https://github.com/enterprise/voice-ai-telecaller.git
-cd voice-ai-telecaller
+git clone https://github.com/yourusername/Vani-Voice-AI.git
+cd Vani-Voice-AI
 
-# Make the enterprise deployment script executable
-chmod +x enterprise-deploy.sh
+# Deploy with Docker
+./deploy.sh
+# Select option 1 for Docker Compose deployment
 
-# Run the interactive deployment manager
-./enterprise-deploy.sh
+# Access the dashboard
+open http://localhost:5000
 ```
-![Intial Setup](/images/image.png)
-Once The Script is run it will ask uvers choice and will give recommendations as per the Hardware in use.
-The Enterprise Deployment Manager will:
-1. Perform comprehensive infrastructure assessment
-2. Validate network conditions and telecom connectivity
-3. Guide you through architecture selection based on your requirements
-4. Create a tailored deployment plan with redundancy options
-5. Configure security, compliance, and monitoring settings
-6. Execute the deployment with continuous validation
-7. Perform post-deployment testing and verification
 
-## Indian Telecom Integration
-
-### Certified Provider Support
-
-| Provider | Connectivity Options | Voice Quality | Recommended For |
-|----------|---------------------|---------------|-----------------|
-| Airtel Business | SIP Trunk, PRI, MPLS | Premium | Enterprise, High Volume |
-| Tata Communications | SIP Connect, ISDN PRI | High | Enterprise, Global Reach |
-| Vodafone-Idea | SIP Trunk, PRI | Good | Mid-size Business |
-| Reliance Jio Business | SIP Trunk | Good | SMB, Regional |
-| Exotel | SIP API | Standard | Developers, SMB |
-| Knowlarity | SIP API | Standard | Developers, SMB |
-| Ozonetel | SIP API | Standard | Cloud Contact Centers |
-
-### Provider-Specific Configuration
-
-Each SIP provider requires specific configuration. The Enterprise Deployment Manager will automatically configure the optimal settings for your selected provider, including:
-
-- Codec selection for Indian networks (G.729 recommended)
-- Jitter buffer optimization
-- Network Address Translation (NAT) traversal techniques
-- Registration retry strategies
-- Failover configurations
-
-### Voice Quality Optimization
-
-The system automatically adapts to Indian telecom network conditions with:
-
-- Dynamic jitter buffer adjustment
-- Packet loss concealment
-- Bandwidth adaptation
-- Codec negotiation based on network conditions
-- RTCP feedback analysis
-
-## Regional Language Configuration
-
-### Supported Language Models
-
-| Language | Model | Accuracy | Training Data |
-|----------|-------|----------|--------------|
-| Indian English | Fine-tuned Whisper Large-v3 | 95%+ | 10,000+ hours |
-| Hindi | AI4Bharat/IndicWhisper | 93%+ | 8,000+ hours |
-| Hinglish | Custom Hybrid Model | 90%+ | 5,000+ hours |
-| Regional Options* | Custom Models | Varies | Varies |
-
-*Regional language models available for: Bengali, Gujarati, Kannada, Malayalam, Marathi, Punjabi, Tamil, Telugu
-
-### Dialect Customization
-
-For enterprise deployments, we offer dialect customization to improve recognition accuracy for specific Indian regions:
-
-1. **Accent Adaptation**: Customizes models for regional Indian English accents
-2. **Vocabulary Enhancement**: Domain-specific terminology for your business
-3. **Custom Entity Recognition**: Trains the system to recognize your product names, service offerings, and business-specific terms
-
-## Security & Compliance
-
-### TRAI Compliance Features
-
-- Automatic Do Not Disturb (DND) registry verification
-- Call consent recording and management
-- Proper identification disclosure automation
-- Call recording announcements
-- Complaint handling mechanism
-
-### Data Security
-
-- End-to-end encryption for all voice data
-- Encrypted storage for recordings and transcripts
-- Role-based access control for all system components
-- Comprehensive audit trails for all system actions
-- Data residency controls for Indian regulatory compliance
-
-## High Availability Configuration
-
-### Active-Active Clusters
-
-The Enterprise Voice AI Telecaller utilizes active-active clustering for all critical components:
-
-- **Telephony Layer**: Multiple FreeSWITCH nodes with Kamailio load balancing
-- **Speech Processing**: Distributed processing with consistent hashing
-- **Conversation Engine**: Stateless design with distributed context management
-- **Integration Layer**: Primary-standby Node-RED with automated failover
-- **Database Layer**: Redis and MongoDB clusters with automatic failover
-
-### Disaster Recovery
-
-- Automated backups with encryption
-- Cross-region replication options
-- Documented recovery procedures with RPO/RTO guarantees
-- Regular recovery testing mechanisms
-
-## Monitoring & Observability
-
-### Enterprise Monitoring Suite
-
-- **Real-time Dashboards**: Call volume, success rates, speech recognition accuracy
-- **Performance Metrics**: Response times, CPU/memory usage, network performance
-- **Quality Metrics**: MOS scores, jitter, packet loss, transcription accuracy
-- **Business Metrics**: Conversion rates, call resolution times, customer satisfaction
-
-### Alerting System
-
-- Multi-channel alerts (SMS, email, Slack, Teams)
-- Escalation policies based on alert severity
-- Alert correlation to reduce noise
-- Predictive alerting based on trend analysis
-
-## Installation Methods
-
-### Enterprise Kubernetes Deployment
-
-For production environments, we recommend our Kubernetes-based deployment:
+### Option 2: Local Development
 
 ```bash
-# Step 1: Configure your Kubernetes context
-kubectl config use-context your-production-cluster
+# Install Python dependencies
+pip install -r requirements-python.txt
 
-# Step 2: Run the Enterprise Deployment Manager
-./enterprise-deploy.sh --mode kubernetes
+# Run the application
+python app.py
 
-# Step 3: Monitor deployment progress
-kubectl get pods -n voice-ai-telecaller
+# Access the dashboard
+open http://localhost:5000
 ```
 
-### High-Availability Docker Deployment
+## System Requirements
 
-For environments without Kubernetes, we offer a HA Docker-based deployment:
+### Minimal Setup (MVP)
+- Single server or local machine
+- 2+ vCPUs, 4GB+ RAM
+- 10GB+ disk space
+- Python 3.11+ or Docker
+- Internet connection
+
+### Production Ready
+- 4+ vCPUs, 8GB+ RAM
+- 50GB+ SSD storage
+- Stable network connection
+- Ubuntu 20.04+ or Docker
+
+## Architecture
+
+```
+┌─────────────────────────────────────────────┐
+│           Web Dashboard (HTML/JS)            │
+└──────────────────┬──────────────────────────┘
+                   │ HTTP/REST API
+┌──────────────────▼──────────────────────────┐
+│         Flask Application (Python)           │
+│  ┌─────────────────────────────────────┐    │
+│  │  Call Management    │  Speech API   │    │
+│  │  Analytics Engine   │  Config System│    │
+│  └─────────────────────────────────────┘    │
+└──────────────────┬──────────────────────────┘
+                   │
+┌──────────────────▼──────────────────────────┐
+│          SQLite Database                     │
+│   Calls • Logs • Transcripts • Config       │
+└─────────────────────────────────────────────┘
+```
+
+## API Endpoints
+
+### Health & Status
+- `GET /health` - Health check endpoint
+- `GET /api/stats` - Call statistics
+
+### Call Management
+- `GET /api/calls` - List all calls
+- `GET /api/calls/<id>` - Get call details
+- `POST /api/calls/initiate` - Start new call
+- `POST /api/calls/<id>/update` - Update call status
+- `POST /api/calls/<id>/transcript` - Add transcript
+
+### Speech Services
+- `POST /api/speech/synthesize` - Text-to-speech
+- `POST /api/speech/recognize` - Speech-to-text
+
+### Configuration
+- `GET /api/config` - Get configuration
+- `POST /api/config` - Update configuration
+
+## Configuration
+
+Copy `.env.example` to `.env` and customize:
 
 ```bash
-# Step 1: Configure your servers
-# Ensure Docker and Docker Swarm are configured on all nodes
+# Application
+PORT=5000
+DEBUG=False
+SECRET_KEY=your-secret-key-here
 
-# Step 2: Run the Enterprise Deployment Manager
-./enterprise-deploy.sh --mode docker-ha
+# Database
+DATABASE_PATH=/data/vani_voice.db
 
-# Step 3: Monitor deployment progress
-docker service ls
+# Optional: External Services (for production)
+# TWILIO_ACCOUNT_SID=your_account_sid
+# TWILIO_AUTH_TOKEN=your_auth_token
 ```
 
+## Using the Dashboard
 
+1. **View Statistics**: See real-time call metrics on the dashboard
+2. **Initiate Call**: Enter phone number, select language, and provide script
+3. **Monitor Calls**: Watch calls progress through different states
+4. **View Logs**: Check call history and transcripts
 
-## Troubleshooting & Diagnostics
+## Development Roadmap
 
-### Built-in Diagnostic Tools
+### Phase 1: MVP (Current) ✅
+- Basic call management system
+- Web dashboard
+- API endpoints
+- Database integration
+- Docker deployment
 
-The system includes comprehensive diagnostics accessible via the admin dashboard or CLI:
+### Phase 2: Integration (Next)
+- [ ] Real SIP provider integration (Twilio/Exotel)
+- [ ] Google Cloud Speech-to-Text integration
+- [ ] Google Cloud Text-to-Speech integration
+- [ ] Webhook support for callbacks
+
+### Phase 3: Enhanced Features
+- [ ] Multi-language speech models
+- [ ] Call recording storage
+- [ ] Advanced analytics dashboard
+- [ ] CRM integration webhooks
+
+### Phase 4: Enterprise Features
+- [ ] Kubernetes deployment
+- [ ] High availability setup
+- [ ] Advanced monitoring
+- [ ] Multi-tenant support
+
+## Integration Guide
+
+### Adding SIP Provider
+
+To integrate with a real SIP provider like Twilio or Exotel:
+
+1. Sign up for provider account
+2. Get API credentials
+3. Add credentials to `.env`
+4. Update `app.py` to use provider SDK
+5. Implement actual call initiation logic
+
+### Adding Speech Services
+
+To integrate Google Cloud Speech services:
 
 ```bash
-# Run a complete system health check
-./diagnostic-tools/system-check.sh
+# Install Google Cloud SDK
+pip install google-cloud-speech google-cloud-texttospeech
 
-# Test SIP connectivity to provider
-./diagnostic-tools/sip-test.sh --provider exotel
+# Add credentials
+export GOOGLE_APPLICATION_CREDENTIALS="path/to/credentials.json"
 
-# Validate speech recognition for a specific language
-./diagnostic-tools/speech-test.sh --language hindi
-
-# Run network quality assessment
-./diagnostic-tools/network-test.sh
+# Update speech endpoints in app.py
 ```
 
-### Common Issues & Solutions
+## Docker Deployment
 
-#### SIP Connection Problems
+The application includes complete Docker support:
 
-**Symptoms:**
-- Calls not connecting
-- One-way audio
-- Registration failures
-
-**Diagnostics:**
 ```bash
-# Check SIP registration status
-./diagnostic-tools/sip-status.sh
+# Build image
+docker build -t vani-voice-ai .
 
-# Test SIP connectivity
-./diagnostic-tools/sip-test.sh --provider your_provider
+# Run container
+docker run -d -p 5000:5000 -v vani-data:/data vani-voice-ai
 
-# View SIP logs
-./diagnostic-tools/view-logs.sh --component telephony --lines 100
+# Or use Docker Compose
+docker-compose up -d
+
+# View logs
+docker-compose logs -f
+
+# Stop
+docker-compose down
 ```
 
-**Common Solutions:**
-- Verify firewall allows UDP traffic on ports 5060 and 10000-20000
-- Ensure proper NAT traversal settings for your network
-- Check SIP credentials and registration settings
-- Validate provider's SIP server status
+## Troubleshooting
 
-#### Speech Recognition Issues
-
-**Symptoms:**
-- Poor transcription accuracy
-- Language detection failures
-- High latency in responses
-
-**Diagnostics:**
+### Port Already in Use
 ```bash
-# Test speech recognition
-./diagnostic-tools/speech-test.sh --file test_audio.wav
-
-# Check speech processor logs
-./diagnostic-tools/view-logs.sh --component speech-processor --lines 100
-
-# Verify model status
-./diagnostic-tools/model-status.sh
+# Change port in .env or docker-compose.yml
+PORT=8080
 ```
 
-**Common Solutions:**
-- Update speech models to latest versions
-- Adjust noise cancellation parameters
-- Check audio quality and format
-- Validate language configuration
+### Database Issues
+```bash
+# Reset database
+rm data/vani_voice.db
+python app.py  # Will recreate database
+```
 
-## Migration Guide
+### Docker Issues
+```bash
+# Rebuild containers
+docker-compose down
+docker-compose up -d --build
+```
 
-### Migrating from Legacy Call Centers
+## Testing
 
-The Enterprise Deployment Manager includes migration assistants for common call center platforms:
+### Test the API
 
-1. **Assessment Phase**:
-   - Inventory existing call flows
-   - Map current integrations
-   - Document business rules
+```bash
+# Health check
+curl http://localhost:5000/health
 
-2. **Parallel Deployment**:
-   - Set up Voice AI alongside existing system
-   - Implement integration adapters
-   - Configure call routing rules
+# Get statistics
+curl http://localhost:5000/api/stats
 
-3. **Gradual Migration**:
-   - Start with non-critical call flows
-   - Monitor performance and accuracy
-   - Gradually increase traffic allocation
+# Initiate a test call
+curl -X POST http://localhost:5000/api/calls/initiate \
+  -H "Content-Type: application/json" \
+  -d '{
+    "phone_number": "+91 98765 43210",
+    "language": "en-IN",
+    "script": "Hello, this is a test call."
+  }'
 
-4. **Complete Transition**:
-   - Redirect all traffic to Voice AI
-   - Maintain legacy system as fallback
-   - Decommission legacy system after stabilization
+# List calls
+curl http://localhost:5000/api/calls
+```
 
-## License & Commercial Terms
+## Project Structure
 
-This project is offered under a dual-license model:
+```
+Vani-Voice-AI/
+├── app.py                      # Main Flask application
+├── requirements-python.txt     # Python dependencies
+├── Dockerfile                  # Docker configuration
+├── docker-compose.yml          # Docker Compose setup
+├── deploy.sh                   # Deployment script
+├── .env.example               # Environment template
+├── templates/
+│   └── index.html             # Web dashboard
+├── data/                       # Database directory (created at runtime)
+└── images/                     # Assets
+    ├── vanivoice-logo.svg
+    └── image.png
+```
 
-1. **Community Edition**: Apache License 2.0 - Free for non-production use
-2. **Enterprise Edition**: Commercial license with SLA guarantees and premium features
+## Technology Stack
 
-Contact our sales team for enterprise licensing details.
+- **Backend**: Python 3.11, Flask
+- **Database**: SQLite (upgradable to PostgreSQL)
+- **Frontend**: HTML, CSS, Vanilla JavaScript
+- **Deployment**: Docker, Docker Compose
+- **Web Server**: Gunicorn
+
+## Contributing
+
+This is an MVP designed for expansion. Contributions welcome for:
+- Real SIP provider integrations
+- Enhanced speech recognition
+- Additional language support
+- UI/UX improvements
+- Documentation
+
+## License
+
+MIT License - See LICENSE file for details
+
+## Support
+
+For issues and questions:
+- Open an issue on GitHub
+- Check existing issues for solutions
+- Review API documentation above
+
+## Acknowledgments
+
+Built as a functional MVP demonstrating voice AI calling capabilities with a focus on Indian markets.
+
+---
+
+**Note**: This is an MVP implementation. For production use, implement proper SIP provider integration, production-grade speech services, authentication, rate limiting, and comprehensive error handling.
